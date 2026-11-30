@@ -84,6 +84,31 @@
         "images/pet_gate_3.jpg",
         "images/pet_gate_4.jpg"
       ]
+    },
+    {
+      "id": "aldo_heels",
+      "name": "ALDO Heeled Flip Flops",
+      "price": 15,
+      "condition": "Like new",
+      "dims": "Size 8",
+      "desc": "White kitten-heel thong sandals. Worn only once.",
+      "status": "available",
+      "photos": [
+        "images/aldo_heels_1.jpg",
+        "images/aldo_heels_2.jpg"
+      ]
+    },
+    {
+      "id": "floor_lamp",
+      "name": "LED Floor Lamp",
+      "price": 5,
+      "condition": "",
+      "dims": "",
+      "desc": "Slim black floor lamp with a round uplight shade.",
+      "status": "available",
+      "photos": [
+        "images/floor_lamp.jpg"
+      ]
     }
   ]
 }
