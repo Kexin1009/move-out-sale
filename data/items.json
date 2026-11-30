@@ -21,11 +21,11 @@
     },
     {
       "id": "folding_chairs",
-      "name": "2 Black Folding Chairs",
-      "price": 10,
+      "name": "2 Black Folding Chairs ($10 each)",
+      "price": 20,
       "condition": "",
       "dims": "",
-      "desc": "Padded seat and back on a black metal frame. Folds flat for storage.",
+      "desc": "Padded seat and back on a black metal frame.",
       "status": "available",
       "photos": [
         "images/folding_chair_1.jpg",
