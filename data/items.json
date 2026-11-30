@@ -7,171 +7,82 @@
   },
   "items": [
     {
-      "id": "sofa",
-      "name": "Beige Linen Loveseat",
-      "price": 20,
-      "condition": "",
-      "dims": "65 \" w",
-      "desc": "Light beige fabric loveseat with a tufted back and wooden legs.",
-      "status": "available",
-      "photos": [
-        "images/sofa.jpg"
-      ]
-    },
-    {
-      "id": "queen_bed_frame",
-      "name": "Queen Bed Frame with Headboard",
-      "price": 20,
-      "condition": "",
-      "dims": "",
-      "desc": "Black metal platform frame with wooden slats and a grey fabric headboard. Queen size.",
-      "status": "available",
-      "photos": [
-        "images/queen_bed_frame.jpg"
-      ]
-    },
-    {
-      "id": "marble_dining_table",
-      "name": "Marble Dining Table",
+      "id": "nightstand",
+      "name": "White Nightstand with Charging Station",
       "price": 15,
       "condition": "",
-      "dims": "44.5\" w 28.3\" d 29.9\" h",
-      "desc": "White marble-pattern top on a black metal frame.",
+      "dims": "13.7\"D x 15.7\"W x 23.6\"H",
+      "desc": "Two drawers and two open shelves, with built-in power outlets and USB ports on top.",
       "status": "available",
       "photos": [
-        "images/marble_dining_table.jpg"
+        "images/nightstand_1.jpg",
+        "images/nightstand_2.jpg"
       ]
     },
     {
-      "id": "desk",
-      "name": "Wood-Top Desk",
-      "price": 20,
-      "condition": "",
-      "dims": "28.98\" H x 47.01\" W x 23.62\" D",
-      "desc": "Wide desk with a wood-grain top and black metal legs. Items on the desk are not included.",
-      "status": "available",
-      "photos": [
-        "images/desk.jpg"
-      ]
-    },
-    {
-      "id": "office_chair",
-      "name": "Office Chair",
-      "price": 10,
-      "condition": "",
-      "dims": "",
-      "desc": "Black mesh back, padded seat, armrests and rolling wheels on a white frame.",
-      "status": "available",
-      "photos": [
-        "images/office_chair.jpg"
-      ]
-    },
-    {
-      "id": "dresser",
-      "name": "White 9-Drawer Dresser",
-      "price": 10,
-      "condition": "",
-      "dims": "39.6\" L x 11.8\" W x 39.5\" H.",
-      "desc": "White frame with nine fabric drawers.",
-      "status": "available",
-      "photos": [
-        "images/dresser.jpg"
-      ]
-    },
-    {
-      "id": "makeup_desk_mirror",
-      "name": "Vanity Desk with Mirror",
-      "price": 10,
-      "condition": "",
-      "dims": "table 24\" W X 16\" D",
-      "desc": "White vanity with a wooden drawer, round mirror and wooden legs.",
-      "status": "available",
-      "photos": [
-        "images/makeup_desk_mirror.jpg"
-      ]
-    },
-    {
-      "id": "side_table",
-      "name": "Nesting Side Tables (Set of 2)",
-      "price": 10,
-      "condition": "",
-      "dims": "",
-      "desc": "Two white tables with wooden legs that tuck together.",
-      "status": "available",
-      "photos": [
-        "images/side_table.jpg"
-      ]
-    },
-    {
-      "id": "floor_lamp",
-      "name": "Floor Lamp with Reading Light",
+      "id": "folding_chairs",
+      "name": "2 Black Folding Chairs",
       "price": 5,
       "condition": "",
       "dims": "",
-      "desc": "Black floor lamp with a main uplight and an adjustable reading arm.",
+      "desc": "Padded seat and back on a black metal frame. Folds flat for storage.",
       "status": "available",
       "photos": [
-        "images/floor_lamp.jpg"
+        "images/folding_chair_1.jpg",
+        "images/folding_chair_2.jpg"
       ]
     },
     {
-      "id": "coat_rack",
-      "name": "Coat Rack with Shelves",
+      "id": "laptop_stand",
+      "name": "Adjustable Laptop Stand",
       "price": 8,
       "condition": "",
       "dims": "",
-      "desc": "Black metal coat rack with hooks and two small wooden corner shelves.",
+      "desc": "Silver aluminum stand with adjustable height and angle. Folds flat.",
       "status": "available",
       "photos": [
-        "images/coat_rack.jpg"
+        "images/laptop_stand_1.jpg",
+        "images/laptop_stand_2.jpg"
       ]
     },
     {
-      "id": "shoe_rack",
-      "name": "4-Tier Shoe Rack",
-      "price": 8,
-      "condition": "",
-      "dims": "",
-      "desc": "Black open shelf with four tiers.",
-      "status": "available",
-      "photos": [
-        "images/shoe_rack.jpg"
-      ]
-    },
-    {
-      "id": "trash_bin",
-      "name": "simplehuman 50L Step Trash Can",
-      "price": 8,
-      "condition": "",
-      "dims": "",
-      "desc": "Grey 50-liter trash can with a foot pedal.",
-      "status": "available",
-      "photos": [
-        "images/trash_bin.jpg"
-      ]
-    },
-    {
-      "id": "cat_tree",
-      "name": "Cat Tree",
+      "id": "panda_tote",
+      "name": "Panda Plush Tote Bag",
       "price": 10,
-      "condition": "",
-      "dims": "31.5\" H",
-      "desc": "Green and beige cat tree with a hideaway, hammock, top perch and scratching ramp.",
+      "condition": "never used",
+      "dims": "",
+      "desc": "Cream faux-fur tote with a panda patch and shoulder strap.",
       "status": "available",
       "photos": [
-        "images/cat_tree.jpg"
+        "images/panda_tote_1.jpg",
+        "images/panda_tote_2.jpg"
       ]
     },
     {
-      "id": "cat_carrier",
-      "name": "Pet Carrier",
-      "price": 5,
+      "id": "hangers",
+      "name": "Plastic Clothes Hangers",
+      "price": 0,
       "condition": "",
       "dims": "",
-      "desc": "For small-medium cat",
+      "desc": "A bundle of black and white plastic hangers.",
       "status": "available",
       "photos": [
-        "images/cat_carrier.jpg"
+        "images/hangers.jpg"
+      ]
+    },
+    {
+      "id": "pet_gate",
+      "name": "Extra Tall Cat Gate",
+      "price": 15,
+      "condition": "",
+      "dims": "68\" tall · fits 30.5\"–47.5\" openings",
+      "desc": "White metal gate with a walk-through door that opens both ways and a 17\" top extension.",
+      "status": "available",
+      "photos": [
+        "images/pet_gate_1.jpg",
+        "images/pet_gate_2.jpg",
+        "images/pet_gate_3.jpg",
+        "images/pet_gate_4.jpg"
       ]
     }
   ]
