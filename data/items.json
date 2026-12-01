@@ -21,8 +21,8 @@
     },
     {
       "id": "folding_chairs",
-      "name": "2 Black Folding Chairs ($8 each)",
-      "price": 16,
+      "name": "2 Black Folding Chairs ($5each)",
+      "price": 10,
       "condition": "",
       "dims": "",
       "desc": "Padded seat and back on a black metal frame.",
@@ -48,7 +48,7 @@
     {
       "id": "panda_tote",
       "name": "Panda Plush Tote Bag",
-      "price": 8,
+      "price": 5,
       "condition": "never used",
       "dims": "",
       "desc": "Cream faux-fur tote with a panda patch and shoulder strap.",
@@ -88,7 +88,7 @@
     {
       "id": "aldo_heels",
       "name": "ALDO Heeled Flip Flops",
-      "price": 15,
+      "price": 10,
       "condition": "Like new",
       "dims": "Size 8",
       "desc": "White kitten-heel thong sandals. Worn only once.",
